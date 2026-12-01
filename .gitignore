@@ -1,0 +1,13 @@
+
+# secrets & local
+.env
+.env.*
+!.env.example
+.vercel/
+.claude/
+CLAUDE.md
+node_modules/
+__pycache__/
+.venv/
+*.log
+.DS_Store
